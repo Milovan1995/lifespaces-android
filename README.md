@@ -96,3 +96,7 @@ Milovan Antić
 ## Licence
 
 This project is licensed under the MIT License.
+
+## Continuous integration
+
+The Android CI workflow builds the debug APK, runs unit tests and lint on pushes and pull requests. Download the debug APK ZIP from Actions → the completed run → Artifacts. Debug signing is for testing only; it is not a guarantee of upgrade compatibility with an existing installed version. Confirm the package and signer before updating a device.
